@@ -1,4 +1,6 @@
-İlaç Takip Sistemi Nedir?
+**İlaç Takip Sistemi Nedir?**
+
+**Proje üyeleri:** @elifarslan, @mervegulludag, @suleturp
 
 Projemiz öncelikli hedefimiz yaşlı ve okuma yazma bilmeyen insanların ilaç isimlerini
 
